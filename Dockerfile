@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=debian:buster-slim
+ARG BASE_IMAGE=bitnami/minideb:buster
 
 # Mutli-stage build to keep final image small. Otherwise end up with
 # curl and openssl installed
